@@ -25,4 +25,5 @@ biobb_wf_md_setup/html/biobb_wf_md_setup.web.ipynb
 *.old.ipynb
 *.bk.ipynb
 \#*\#
+__*__/
 .DS_Store
